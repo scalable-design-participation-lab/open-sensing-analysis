@@ -152,7 +152,7 @@ window.Quarto = {
 </section>
 <section id="opening-the-shadow-data" class="level3">
 <h3 class="anchored" data-anchor-id="opening-the-shadow-data">Opening the shadow data</h3>
-<div id="3b1bfccb" class="cell" data-execution_count="1">
+<div id="a7f024c3" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -197,56 +197,56 @@ window.Quarto = {
 <th data-quarto-table-cell-role="th">0</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 16:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.278776</td>
-<td>0.277620</td>
-<td>0.357219</td>
-<td>0.414901</td>
+<td>0.0</td>
+<td>0.602524</td>
+<td>0.550542</td>
+<td>0.496768</td>
+<td>0.671209</td>
+<td>0.704070</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">1</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 17:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.353219</td>
-<td>0.332050</td>
-<td>0.384472</td>
-<td>0.428886</td>
+<td>1.0</td>
+<td>0.911672</td>
+<td>0.617463</td>
+<td>0.553242</td>
+<td>0.683410</td>
+<td>0.703541</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">2</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 18:00:00</td>
-<td>0</td>
-<td>0.264984</td>
-<td>0.470618</td>
-<td>0.446016</td>
-<td>0.373684</td>
-<td>0.418665</td>
+<td>1.0</td>
+<td>0.993691</td>
+<td>0.669598</td>
+<td>0.583984</td>
+<td>0.656412</td>
+<td>0.674404</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">3</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 19:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.307330</td>
-<td>0.347405</td>
-<td>0.273970</td>
-<td>0.333251</td>
+<td>1.0</td>
+<td>1.000000</td>
+<td>0.508604</td>
+<td>0.527169</td>
+<td>0.589980</td>
+<td>0.609456</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">4</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 20:00:00</td>
-<td>0</td>
+<td>0.0</td>
 <td>0.211356</td>
-<td>0.286934</td>
-<td>0.254385</td>
-<td>0.176078</td>
-<td>0.177021</td>
+<td>0.320194</td>
+<td>0.435326</td>
+<td>0.435861</td>
+<td>0.479162</td>
 </tr>
 </tbody>
 </table>
@@ -254,7 +254,7 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<div id="7b2c9af2" class="cell" data-execution_count="2">
+<div id="852538a5" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>SENSOR_NAMES <span class="op">=</span> <span class="bu">list</span>(shadow_data[<span class="st">"sensor_name"</span>].unique())</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>shadow_by_sensor <span class="op">=</span> {}</span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -351,7 +351,7 @@ window.Quarto = {
 </section>
 <section id="opening-the-sensor-data" class="level3">
 <h3 class="anchored" data-anchor-id="opening-the-sensor-data">Opening the Sensor Data</h3>
-<div id="634a0a79" class="cell" data-execution_count="3">
+<div id="21714fab" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>SENSOR_FILES <span class="op">=</span> {</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Boston World Series Way"</span>: <span class="st">"world_series_way.csv"</span>,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Boston Robinson Hall"</span>: <span class="st">"robinson_hall.csv"</span>,</span>
@@ -438,7 +438,7 @@ window.Quarto = {
 </section>
 <section id="computing-the-differences" class="level3">
 <h3 class="anchored" data-anchor-id="computing-the-differences">Computing the differences</h3>
-<div id="93eb042f" class="cell" data-execution_count="4">
+<div id="79696c54" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_included_indices(ref_values, tested_values):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(tested_values)</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    included_indices <span class="op">=</span> []</span>
@@ -485,7 +485,7 @@ window.Quarto = {
 </section>
 <section id="splitting-day-and-night-hours" class="level3">
 <h3 class="anchored" data-anchor-id="splitting-day-and-night-hours">Splitting day and night hours</h3>
-<div id="66c39bc3" class="cell" data-execution_count="5">
+<div id="2936ebc5" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>MODEL_RADII <span class="op">=</span> [<span class="dv">0</span>, <span class="dv">50</span>, <span class="dv">100</span>]</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a>shadow_columns <span class="op">=</span> [<span class="ss">f"shadow_radius_</span><span class="sc">{</span>radius<span class="sc">}</span><span class="ss">m"</span> <span class="cf">for</span> radius <span class="kw">in</span> MODEL_RADII]</span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -523,14 +523,14 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">Boston Robinson Hall</th>
-<td>2268</td>
-<td>2856</td>
+<td>4102</td>
+<td>1022</td>
 <td>5693</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">Boston Gainsborough Parking Garage</th>
-<td>2929</td>
-<td>1061</td>
+<td>3526</td>
+<td>464</td>
 <td>4317</td>
 </tr>
 </tbody>
@@ -555,7 +555,7 @@ window.Quarto = {
 <li><span class="math inline">\(\varepsilon_{s,t}\)</span> is the error. Its standard errors are grouped by date (Boston time), because hours of the same day share their weather.</li>
 </ul>
 <p>The model is fit on day hours only, once per sensor and radius: 2 sensors × 3 radii = 6 models.</p>
-<div id="d19a3b97" class="cell" data-execution_count="6">
+<div id="5b85c5b5" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>models_by_sensor <span class="op">=</span> {}</span>
 <span id="cb6-2"><a href="#cb6-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> name <span class="kw">in</span> ANALYZED_SENSORS:</span>
 <span id="cb6-3"><a href="#cb6-3" aria-hidden="true" tabindex="-1"></a>    day_hours <span class="op">=</span> all_sensors_data[name][<span class="st">"day_hours"</span>]</span>
@@ -580,37 +580,37 @@ window.Quarto = {
 <div class="cell-output cell-output-stdout">
 <pre><code>Boston Robinson Hall
 
-=============================================
-                  0 m       50 m     100 m   
----------------------------------------------
-Intercept      0.8562*** 0.2066**  -0.3996***
-               (0.0609)  (0.0814)  (0.1065)  
-shadow_value   1.7803*** 3.4381*** 4.3868*** 
-               (0.1335)  (0.2517)  (0.2940)  
-R-squared      0.1224    0.1401    0.1467    
-R-squared Adj. 0.1223    0.1399    0.1465    
-N              5124      5124      5124      
-=============================================
+==============================================
+                  0 m       50 m      100 m   
+----------------------------------------------
+Intercept      -0.0450   -0.5517*** -1.0717***
+               (0.0784)  (0.0883)   (0.1152)  
+shadow_value   2.1100*** 3.1103***  3.8262*** 
+               (0.1085)  (0.1742)   (0.2146)  
+R-squared      0.1113    0.0897     0.1032    
+R-squared Adj. 0.1111    0.0896     0.1031    
+N              5124      5124       5124      
+==============================================
 Standard errors in parentheses.
 * p&lt;.1, ** p&lt;.05, ***p&lt;.01
 Boston Gainsborough Parking Garage
 
-============================================
-                  0 m       50 m     100 m  
---------------------------------------------
-Intercept      0.7497*** 0.4069*** 0.2832***
-               (0.0623)  (0.0685)  (0.0748) 
-shadow_value   2.2583*** 3.6133*** 3.9725***
-               (0.0875)  (0.1431)  (0.1599) 
-R-squared      0.1390    0.2240    0.1967   
-R-squared Adj. 0.1388    0.2239    0.1965   
-N              3990      3990      3990     
-============================================
+==============================================
+                  0 m       50 m      100 m   
+----------------------------------------------
+Intercept      0.3118*** -0.5567*** -0.7450***
+               (0.0627)  (0.0795)   (0.0903)  
+shadow_value   2.3715*** 3.7904***  4.1870*** 
+               (0.0883)  (0.1434)   (0.1614)  
+R-squared      0.0807    0.1532     0.1448    
+R-squared Adj. 0.0805    0.1530     0.1446    
+N              3990      3990       3990      
+==============================================
 Standard errors in parentheses.
 * p&lt;.1, ** p&lt;.05, ***p&lt;.01</code></pre>
 </div>
 </div>
-<p>Low-cost sensor networks assume that temperature differences between sensors reflect differences between neighborhoods. We show that direct sun on a sensor adds about 2 °C to its reading. In our Boston network, the hottest readings belong to the sensors that are most often in the sun. We base this on a shadow simulation of the city’s 3D model and on hourly readings from five sensors.</p>
+<p>Low-cost sensor networks assume that temperature differences between sensors reflect differences between neighborhoods. Through this analysis we show that direct sun on a sensor adds about 2 °C to its reading. In our Boston network, the hottest readings belong to the sensors that are most often in the sun. We base this on a shadow simulation of the city’s 3D model and on hourly readings from five sensors.</p>
 </section>
 
 </main>

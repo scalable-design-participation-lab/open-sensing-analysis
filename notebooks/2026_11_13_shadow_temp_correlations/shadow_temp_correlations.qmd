@@ -75,6 +75,9 @@ gdf_buildings = gdf_buildings.rename(
     }
 )
 
+FEET_TO_METERS = 0.3048
+gdf_buildings["height"] = gdf_buildings["height"] * FEET_TO_METERS
+
 gdf_trees_intersection.head(5)
 ```
 

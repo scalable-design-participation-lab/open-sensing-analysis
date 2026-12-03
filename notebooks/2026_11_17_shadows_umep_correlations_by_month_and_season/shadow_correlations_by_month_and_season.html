@@ -123,7 +123,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
 <section id="opening-the-shadow-data" class="level3">
 <h3 class="anchored" data-anchor-id="opening-the-shadow-data">Opening the shadow data</h3>
-<div id="36792b88" class="cell" data-execution_count="1">
+<div id="1c634214" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="im">from</span> pathlib <span class="im">import</span> Path</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> pandas <span class="im">as</span> pd</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
@@ -171,56 +171,56 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <th data-quarto-table-cell-role="th">0</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 16:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.278776</td>
-<td>0.277620</td>
-<td>0.357219</td>
-<td>0.414901</td>
+<td>0.0</td>
+<td>0.602524</td>
+<td>0.550542</td>
+<td>0.496768</td>
+<td>0.671209</td>
+<td>0.704070</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">1</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 17:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.353219</td>
-<td>0.332050</td>
-<td>0.384472</td>
-<td>0.428886</td>
+<td>1.0</td>
+<td>0.911672</td>
+<td>0.617463</td>
+<td>0.553242</td>
+<td>0.683410</td>
+<td>0.703541</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">2</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 18:00:00</td>
-<td>0</td>
-<td>0.264984</td>
-<td>0.470618</td>
-<td>0.446016</td>
-<td>0.373684</td>
-<td>0.418665</td>
+<td>1.0</td>
+<td>0.993691</td>
+<td>0.669598</td>
+<td>0.583984</td>
+<td>0.656412</td>
+<td>0.674404</td>
 </tr>
 <tr class="even">
 <th data-quarto-table-cell-role="th">3</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 19:00:00</td>
-<td>0</td>
-<td>0.211356</td>
-<td>0.307330</td>
-<td>0.347405</td>
-<td>0.273970</td>
-<td>0.333251</td>
+<td>1.0</td>
+<td>1.000000</td>
+<td>0.508604</td>
+<td>0.527169</td>
+<td>0.589980</td>
+<td>0.609456</td>
 </tr>
 <tr class="odd">
 <th data-quarto-table-cell-role="th">4</th>
 <td>Boston West Village B</td>
 <td>2024-11-15 20:00:00</td>
-<td>0</td>
+<td>0.0</td>
 <td>0.211356</td>
-<td>0.286934</td>
-<td>0.254385</td>
-<td>0.176078</td>
-<td>0.177021</td>
+<td>0.320194</td>
+<td>0.435326</td>
+<td>0.435861</td>
+<td>0.479162</td>
 </tr>
 </tbody>
 </table>
@@ -229,7 +229,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>Now we filter the hours that each of the sensors was exposed to the sun. A sensor is</p>
-<div id="669abac9" class="cell" data-execution_count="2">
+<div id="5085387a" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>SENSOR_NAMES <span class="op">=</span> <span class="bu">list</span>(shadow_data[<span class="st">"sensor_name"</span>].unique())</span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">#Get the subdfs for each of the sensors</span></span>
@@ -243,7 +243,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="opening-the-sensor-data" class="level3">
 <h3 class="anchored" data-anchor-id="opening-the-sensor-data">Opening the sensor data</h3>
-<div id="d93a502a" class="cell" data-execution_count="3">
+<div id="4932aa47" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>SENSOR_FILE_PATHS <span class="op">=</span> {</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Boston World Series Way"</span>: PARENT_DATA_PATH<span class="op">/</span><span class="st">"world_series_way.csv"</span>,</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Boston Robinson Hall"</span>: PARENT_DATA_PATH<span class="op">/</span><span class="st">"robinson_hall.csv"</span>, </span>
@@ -271,7 +271,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="organize-the-data-by-season-and-month" class="level3">
 <h3 class="anchored" data-anchor-id="organize-the-data-by-season-and-month">Organize the data by season and month</h3>
 <p>We’ll need to make sure to only consider months where there is enough data.</p>
-<div id="56108c9e" class="cell" data-execution_count="4">
+<div id="5d4f1302" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">#I think we can divide by season or by month here.</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>ALL_SEASON_INTERVALS <span class="op">=</span> {</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Spring"</span>: (MonthDayClass(day <span class="op">=</span> <span class="dv">1</span>, month <span class="op">=</span> <span class="dv">3</span>), MonthDayClass(day <span class="op">=</span> <span class="dv">31</span>, month <span class="op">=</span> <span class="dv">5</span>)),</span>
@@ -374,7 +374,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </div>
 </div>
 <p>Let’s obtain the same plot but per-month</p>
-<div id="f947e8ab" class="cell" data-execution_count="5">
+<div id="a90428ec" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a>count_distributions <span class="op">=</span> []</span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(<span class="bu">len</span>(MONTH_KEYS))</span>
@@ -413,7 +413,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="computing-the-differences" class="level3">
 <h3 class="anchored" data-anchor-id="computing-the-differences">Computing the differences</h3>
-<div id="d3965a76" class="cell" data-execution_count="6">
+<div id="535fadba" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="co">#Find indices common to both arrays</span></span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> get_included_indices(reference_values, tested_values):</span>
 <span id="cb7-3"><a href="#cb7-3" aria-hidden="true" tabindex="-1"></a>    n <span class="op">=</span> <span class="bu">len</span>(tested_values)</span>
@@ -497,7 +497,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="splitting-days-and-night-hours" class="level3">
 <h3 class="anchored" data-anchor-id="splitting-days-and-night-hours">Splitting days and night hours</h3>
-<div id="a734882f" class="cell" data-execution_count="7">
+<div id="0111c6fd" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a>MODEL_RADII <span class="op">=</span> [<span class="dv">0</span>,<span class="dv">50</span>,<span class="dv">100</span>]</span>
 <span id="cb9-2"><a href="#cb9-2" aria-hidden="true" tabindex="-1"></a>shadow_columns <span class="op">=</span> [<span class="ss">f"shadow_radius_</span><span class="sc">{</span>radius<span class="sc">}</span><span class="ss">m"</span> <span class="cf">for</span> radius <span class="kw">in</span> MODEL_RADII]</span>
 <span id="cb9-3"><a href="#cb9-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -543,7 +543,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb9-43"><a href="#cb9-43" aria-hidden="true" tabindex="-1"></a>            sensor_dictionary <span class="op">=</span> sensor_dictionary</span>
 <span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a>        )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="ef1a7c37" class="cell" data-execution_count="8">
+<div id="c04dce94" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>PLOTTED_SENSOR <span class="op">=</span> <span class="st">"Boston Robinson Hall"</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a>HOUR_TYPE_COLORS <span class="op">=</span> {</span>
 <span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"day hours in the sun"</span>: cmc.batlow(<span class="fl">0.85</span>),</span>
@@ -582,7 +582,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="training-the-models" class="level3">
 <h3 class="anchored" data-anchor-id="training-the-models">Training the models</h3>
-<div id="3dcc0c35" class="cell" data-execution_count="9">
+<div id="418ad772" class="cell" data-execution_count="9">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href="#cb11-1" aria-hidden="true" tabindex="-1"></a>models_by_season_by_sensor <span class="op">=</span> {}</span>
 <span id="cb11-2"><a href="#cb11-2" aria-hidden="true" tabindex="-1"></a>models_by_month_by_sensor <span class="op">=</span> {}</span>
 <span id="cb11-3"><a href="#cb11-3" aria-hidden="true" tabindex="-1"></a></span>
@@ -632,7 +632,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="b1-coefficients-per-season" class="level3">
 <h3 class="anchored" data-anchor-id="b1-coefficients-per-season">b1 coefficients per season</h3>
-<div id="ddb952dc" class="cell" data-execution_count="10">
+<div id="dd6bb630" class="cell" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Plotting the b1 coefficients for each season and each radius</span></span>
 <span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> plot_b1_coefficients(sensor_data_by_period, radius_index):</span>
@@ -677,12 +677,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb12-42"><a href="#cb12-42" aria-hidden="true" tabindex="-1"></a>        radius_index <span class="op">=</span> k</span>
 <span id="cb12-43"><a href="#cb12-43" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>P-values of Boston Robinson Hall, radius 0 m: [9.014126211126833e-22, 1.1160006728834894e-35, 2.680743828495065e-14, 5.449264650590554e-07]
-P-values of Boston Gainsborough Parking Garage, radius 0 m: [2.1855259794879567e-33, 6.380947749305872e-21, 6.734331340822953e-44, 1.064611856812815e-56]
-P-values of Boston Robinson Hall, radius 50 m: [4.116185100724911e-24, 1.0781056152672352e-35, 1.0055495297191682e-16, 2.451055660936384e-11]
-P-values of Boston Gainsborough Parking Garage, radius 50 m: [7.732945111872087e-34, 1.3171310357677103e-36, 1.3918212112532162e-45, 3.2149215409314967e-47]
-P-values of Boston Robinson Hall, radius 100 m: [7.140132897352737e-24, 3.155031496696014e-36, 9.043816853741763e-22, 1.3643207615891957e-29]
-P-values of Boston Gainsborough Parking Garage, radius 100 m: [3.3430516291770805e-34, 2.02415950495793e-34, 2.4112618974852315e-47, 1.082785376585304e-46]</code></pre>
+<pre><code>P-values of Boston Robinson Hall, radius 0 m: [8.766969986808257e-31, 1.0825574266312355e-30, 2.6489229699354933e-32, 9.547266547385022e-58]
+P-values of Boston Gainsborough Parking Garage, radius 0 m: [2.7867624807832015e-21, 1.8632590611683462e-23, 4.160027240336289e-48, 3.535143812492785e-54]
+P-values of Boston Robinson Hall, radius 50 m: [3.4902890780043375e-27, 2.9265116102688913e-29, 7.227936436358915e-30, 7.059101091663643e-44]
+P-values of Boston Gainsborough Parking Garage, radius 50 m: [1.306985331738759e-32, 4.981053254053006e-30, 1.857175163630291e-48, 5.227145571648921e-53]
+P-values of Boston Robinson Hall, radius 100 m: [4.515330449836159e-27, 4.1316512743456025e-31, 1.0791237605966582e-28, 1.0761637596901908e-48]
+P-values of Boston Gainsborough Parking Garage, radius 100 m: [5.1074595149097585e-34, 1.145697934760864e-28, 6.808726626739296e-50, 3.0575980661707273e-50]</code></pre>
 </div>
 <div class="cell-output cell-output-display">
 <div>
@@ -709,19 +709,19 @@ P-values of Boston Gainsborough Parking Garage, radius 100 m: [3.343051629177080
 </section>
 <section id="b1-coefficients-per-month" class="level3">
 <h3 class="anchored" data-anchor-id="b1-coefficients-per-month">b1 coefficients per month</h3>
-<div id="8e9b658f" class="cell" data-execution_count="11">
+<div id="e0aed9fe" class="cell" data-execution_count="11">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> k <span class="kw">in</span> <span class="bu">range</span>(<span class="dv">0</span>,<span class="bu">len</span>(MODEL_RADII)):</span>
 <span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>    plot_b1_coefficients(</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>        sensor_data_by_period <span class="op">=</span> all_sensor_data_by_month,</span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>        radius_index <span class="op">=</span> k</span>
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>    )</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>P-values of Boston Robinson Hall, radius 0 m: [0.613296603304627, 2.2879832496105208e-10, 1.4210688520048737e-15, 2.786024128117763e-09, 7.874578295113473e-09, 9.75062098746004e-13, 1.0665781901469163e-19, 2.1983603806714285e-06, 4.012608303182331e-08, 2.6650978258394224e-09, 0.002000563597572986, 0.0028145307909147772]
-P-values of Boston Gainsborough Parking Garage, radius 0 m: [4.661649407817273e-23, 2.0115266292519276e-22, 9.305419759685091e-18, 3.771935824239703e-14, 2.0732211705559e-11, 3.599863272303972e-12, 9.811100593636146e-10, 6.583339965371342e-08, 5.761302722639443e-23, 4.2825530327535346e-13, 1.3902366244925141e-18, 1.3700970561967692e-16]
-P-values of Boston Robinson Hall, radius 50 m: [3.455138748777938e-06, 6.883752661963246e-15, 2.9751839606970953e-16, 2.4231243859771175e-10, 4.7008193699497885e-08, 2.4315960349050544e-12, 5.9565361866973056e-21, 4.3467034421084327e-07, 4.037298517054322e-17, 5.545180904178417e-11, 0.002741500367570566, 0.19911586307482831]
-P-values of Boston Gainsborough Parking Garage, radius 50 m: [2.347072333590973e-16, 3.265750185311196e-21, 4.7723010010772844e-20, 3.8750488052410025e-14, 3.6178867888944736e-07, 1.4191011347133983e-17, 3.331212795821524e-17, 2.969987304544935e-10, 1.1985688517253269e-24, 4.0704758873813105e-15, 1.6293848308410044e-14, 5.141849717434696e-15]
-P-values of Boston Robinson Hall, radius 100 m: [1.7173638915532995e-14, 6.929835863897593e-20, 1.212558568487669e-15, 5.5215322716977535e-11, 4.139753303374164e-07, 3.15876262381963e-13, 1.6373191138767255e-21, 1.1155688630746143e-06, 3.5440768843534676e-14, 2.0635301714534405e-11, 8.701936415195492e-13, 1.481947382357404e-30]
-P-values of Boston Gainsborough Parking Garage, radius 100 m: [1.5213267979529986e-17, 4.8340463506766364e-21, 1.4471156242399241e-18, 2.569800250366918e-15, 6.457143596713661e-07, 4.969465894461166e-21, 1.872879006889874e-15, 1.4565302820262637e-10, 5.1388671614130385e-26, 1.890914722618912e-15, 8.172341922427695e-15, 1.4915315365682907e-15]</code></pre>
+<pre><code>P-values of Boston Robinson Hall, radius 0 m: [1.4235690466515837e-19, 8.742222572810228e-25, 5.481236237257942e-23, 6.238084388179922e-10, 1.7876949619756603e-09, 4.09212889003487e-12, 1.372487993513443e-14, 2.9545400795901703e-06, 2.165074440385162e-16, 1.2261780519630126e-13, 5.827156770822856e-14, 2.789768640562793e-23]
+P-values of Boston Gainsborough Parking Garage, radius 0 m: [3.928796341021208e-18, 3.164390987729798e-22, 4.478470011253624e-16, 0.0003962225787521577, 4.203280268797312e-13, 7.579765960564142e-13, 5.480433891294958e-12, 9.857821414462428e-05, 2.906209392878426e-34, 2.7123671625770197e-15, 2.913860739554554e-17, 7.582892539806753e-16]
+P-values of Boston Robinson Hall, radius 50 m: [2.7827639290126053e-16, 9.793350841700523e-23, 1.047201717780642e-19, 3.8651931782291294e-10, 1.6615119881304383e-05, 1.6666192851243104e-11, 1.507332256630019e-18, 9.58172814304881e-05, 3.2098600648624755e-13, 3.8803402445935127e-14, 1.7560097326845462e-14, 1.0507327484999306e-29]
+P-values of Boston Gainsborough Parking Garage, radius 50 m: [4.778217629581608e-19, 2.5188486029845456e-23, 3.125615858193083e-19, 3.0398902032769745e-10, 4.7095012252163705e-09, 1.2461966075993178e-15, 1.596226526822625e-13, 7.307233802349049e-11, 3.8895893322497475e-23, 8.655051711217055e-16, 1.7748451789799032e-17, 2.7575982967840665e-16]
+P-values of Boston Robinson Hall, radius 100 m: [1.27378933118978e-19, 2.824649002443513e-22, 1.737624435822517e-19, 1.2575817649481693e-10, 1.3299042038943476e-05, 2.5572243841407145e-12, 4.8746847431835633e-20, 3.639541809545318e-05, 1.679155918073462e-11, 1.8068898789020686e-12, 1.9278336525062507e-15, 5.514859061767409e-30]
+P-values of Boston Gainsborough Parking Garage, radius 100 m: [4.3149041472688897e-16, 8.516253116929692e-23, 1.3750554907351184e-19, 6.836826296952035e-11, 7.916216616173386e-08, 1.2981506186884963e-18, 1.1095663245843032e-12, 1.1289363917725373e-10, 3.543645011773776e-23, 1.6999189796141283e-16, 1.736235326725348e-17, 1.4192862311898493e-16]</code></pre>
 </div>
 <div class="cell-output cell-output-display">
 <div>
